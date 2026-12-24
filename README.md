@@ -8,6 +8,23 @@ Rellenas tus datos una vez, eliges plantilla y colores, ves el resultado al
 instante, y lo exportas a PDF con texto real (no una imagen), listo para
 enviar.
 
+## Capturas
+
+<p align="center"><img src="docs/capturas/editor.png" alt="Editor con el formulario a la izquierda y el currículum en vivo a la derecha" width="820"></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/capturas/plantilla-dos-columnas.png" alt="Currículum con la plantilla de dos columnas en morado"><br><sub><b>Plantilla «Dos columnas»</b></sub></td>
+    <td align="center" width="50%"><img src="docs/capturas/plantilla-elegante.png" alt="Currículum con la plantilla elegante en burdeos"><br><sub><b>Plantilla «Elegante»</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/capturas/carta.png" alt="Carta de presentación a juego con el currículum"><br><sub><b>Carta de presentación</b></sub></td>
+    <td align="center" width="50%"><img src="docs/capturas/ofertas.png" alt="Tabla de candidaturas con la nota de encaje"><br><sub><b>Seguimiento de ofertas</b></sub></td>
+  </tr>
+</table>
+
+Capturas de la app con un currículum de ejemplo ficticio.
+
 ## Qué puedes hacer
 
 - Rellenar tu perfil por secciones: contacto y foto, experiencia, estudios,
